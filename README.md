@@ -12,3 +12,7 @@ A small website built for ITM 202 unit 1 Lab.
 
 -Name: Rajat Singh Tamang
 -Roll number: 38
+
+## Updated
+
+-README updated directly on GitHub.
